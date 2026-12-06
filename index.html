@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colectivos de Buenos Aires</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 20px;
+    background: #0057B8;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 3px solid white;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.info {
+    background: #FFD700;
+    color: black;
+    padding: 15px;
+}
+
+.info h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.info p {
+    margin: 5px 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+}
+
+@media(max-width: 600px) {
+    .galeria { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🚌 COLECTIVOS DE BUENOS AIRES 🇦🇷</h1>
+
+<div class="galeria">
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e" alt="Colectivo 1">
+        <div class="info">
+            <h2>COLECTIVO 1</h2>
+            <p>Modelo: Mercedes-Benz OH 1621</p>
+            <p>Velocidad: 90 km/h</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957" alt="Colectivo 2">
+        <div class="info">
+            <h2>COLECTIVO 2</h2>
+            <p>Modelo: Mercedes-Benz OH 1721</p>
+            <p>Velocidad: 100 km/h</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1572862905000-c5b7c4f6c9c5" alt="Colectivo 3">
+        <div class="info">
+            <h2>COLECTIVO 3</h2>
+            <p>Modelo: Agrale MT 17.0</p>
+            <p>Velocidad: 85 km/h</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1570125909517-53cb21c89ff2" alt="Colectivo 4">
+        <div class="info">
+            <h2>COLECTIVO 4</h2>
+            <p>Modelo: Volkswagen 17.230</p>
+            <p>Velocidad: 95 km/h</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=800" alt="Colectivo 5">
+        <div class="info">
+            <h2>COLECTIVO 5</h2>
+            <p>Modelo: Mercedes-Benz O 500</p>
+            <p>Velocidad: 110 km/h</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=800" alt="Colectivo 6">
+        <div class="info">
+            <h2>COLECTIVO 6</h2>
+            <p>Modelo: Scania K 250</p>
+            <p>Velocidad: 105 km/h</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+  </html>
